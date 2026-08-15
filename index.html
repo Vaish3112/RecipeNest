@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeNest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="myHeader">
+        <div class="headerDiv">
+
+            <div class="logo">
+                <h1 class="headerHeading">🍽️ RecipeNest</h1>
+                <p class="tagline">Find • Cook • Enjoy</p>
+            </div>
+
+            <form class="searchForm">
+                <input type="text" id="searchInput" class="headerInput" autocomplete="off" placeholder="Search for a recipe...">
+                <button type="submit" class="headerButton">🔍 Search </button>
+            </form>
+
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="mainDiv">
+            Discover delicious recipes from around the world 🍴
+        </div>
+        
+        <!-- Recipe Instruction Card -->
+        <div class="recipe">
+            <button class="recipeBtn" aria-label="Close recipe details">&times;</button>
+            <h1 class="recipeName">Recipe Details</h1>
+            <h3 class="recipeIngredients">Ingredients</h3>
+            <ul class="recipeList">
+                <li class="recipeItem">Recipe ingredients will appear here.</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            &copy; 2026 RecipeNest &bull; Developed by Vaishanvi Gupta
+            &bull; Powered by <a href="https://www.themealdb.com/" target="_blank" rel="noopener noreferrer"> TheMealDB API </a>
+        </p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
